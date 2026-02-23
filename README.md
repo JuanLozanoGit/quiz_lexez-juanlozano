@@ -68,11 +68,15 @@ El programa transita por los siguientes estados según el carácter leído:
 ## Ejemplo de `entrada.txt`
 
 ```text
-suma
-100
+variable1
+12345
 +
 ++
-var123
+a
+9
+temp_var
+12.5
++1
 +++
 
 ```
